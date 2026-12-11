@@ -1,0 +1,23 @@
+body {
+    background-color: #eaf5fb;
+}
+
+.text-center {
+    text-align: center;
+}
+
+h1 {
+    color: #9a4316;
+}
+
+button {
+    background-color: #ffd3a3;
+}
+
+#result {
+    background-color: #fff2df;
+    border: orange solid;
+    padding: 10px;
+    position: relative;
+    top: 10px;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <title>JS Array and Object</title>
+    <script>
+        var test = new Array(3);
+        test[0] = "Ben";
+        test[1] = 95;
+        test[2] = true;
+        console.log(test);
+        var movies = ["Avengers", "Captain Marvel", "Black Panther", "Spiderman"];
+        console.log(movies[2]);
+        movies[0] = "Wonder Woman";
+        console.log(movies);
+        movies.push("Avengers");
+        console.log(movies);
+        movies.pop();
+        console.log(movies);
+        var movie = {
+            title: "Captain Marvel",
+            time: "2pm"
+        };
+        alert(movie.titl);
+        movie.status = "unavailable";
+        console.log(movie);
+
+        var movieDetails = [
+            {
+                title: "Avengers",
+                time: "12pm",
+                status: "available"
+            },
+            {
+                title: "Captain Marvel",
+                time: "2pm",
+                status: "unavailable"
+
+            },
+            {
+                title: "Black Panther",
+                time: "4pm",
+                status: "available"
+            },
+            {
+                title: "Spiderman",
+                time: "6pm",
+                status: "available"
+            }
+        ];
+        for (var movie of movieDetails) {
+            if (movie.status === "available") {
+                console.log("The movie " + movie.title + " is available at " + movie.time);
+            }
+            else {
+                console.log("Sorry the movie " + movie.title + " is sold out");
+            }
+        };
+        var fruits = [];
+        for (i = 0; i < 10; i++) {
+            fruits[i] = prompt("Enter a fruit");
+        }
+        alert("Fruits contain" + fruits);
+
+        var movies2 = ["Avengers", "Captain Marvel", "Black Panther", "Spiderman"];
+        movie2.forEach(function (movie) {
+            alert(movie);
+        })
+    </script>
+</head>
+
+<body>
+    <h1>This is the exercise for JS array and object.</h1>
+
+</body>
+
+</html>
